@@ -403,6 +403,23 @@
       color: var(--text-secondary);
     }
 
+    /* Keep the entire Protect Privacy AI wordmark visible on wide screens. */
+    .guide-img.privacy-banner {
+      height: clamp(108px, 30vw, 160px);
+      background: #394040;
+    }
+
+    .guide-img.privacy-banner img {
+      max-width: 460px;
+      margin: 0 auto;
+      object-fit: cover;
+    }
+
+    .privacy-resource .guide-sub {
+      font-size: 0.875rem;
+      margin-top: 2px;
+    }
+
     /* Guides */
     .guide {
       display: block;
@@ -681,6 +698,23 @@
           <p class="tile-title">Articles</p>
         </a>
       </div>
+
+      <a class="guide privacy-resource" href="https://www.protectprivacy.ai/" target="_blank" rel="noopener noreferrer">
+        <div class="guide-img privacy-banner">
+          <img src="images/protect-privacy-ai.png" alt="" width="1200" height="630" loading="lazy" decoding="async" />
+        </div>
+        <div class="guide-footer">
+          <div>
+            <p class="guide-title">Protect Privacy AI</p>
+            <p class="guide-sub">Get help removing intimate images shared without your consent.</p>
+          </div>
+          <svg class="share-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M14 5H19V10" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M10 14L19 5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M19 14V17C19 18.1046 18.1046 19 17 19H7C5.89543 19 5 18.1046 5 17V7C5 5.89543 5.89543 5 7 5H10" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+      </a>
     </section>
 
     <section class="section">
